@@ -1,1 +1,1 @@
-Install these fonts to see the correct logo.
+Install this font to see the correct logo.
